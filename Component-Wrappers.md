@@ -1,7 +1,7 @@
 ## Component Wrappers
 
 Most of KSwing is made up of wrappers of Swing components.
-These functions are extensions of `Container` (like a JFrame or JPanel) and are added after being constructed.
+These functions are extensions of `Container` (like a `JFrame` or `JPanel`) and are added after being constructed.
 For example: 
 ```kotlin
 with(frame) { // with() is a kotlin builtin - see https://kotlinlang.org/docs/scope-functions.html
@@ -60,4 +60,4 @@ Special cases:
 - `JLabel` have an optional custom `HtmlDecorations` parameter to wrap your text in HTML and add `text-align`
 - `JList` has a default parameter of `DefaultListModel` (not present in normal Swing)
 - Only lazy vairants of `JMenuBar` and `JPopupMenu` are provided because adding them to containers is usually a mistake
-- `JPanel` has an empty border by default
+- `JPanel` has an empty border by default, and also has constructors for all built-in layouts (i.e. `KGridPanel`)
